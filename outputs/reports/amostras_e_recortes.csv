@@ -1,0 +1,7 @@
+﻿analise,registros_disponiveis,registros_usados,justificativa
+transform_yeojohnson_lambda_atraso_partida_min,167132,100000,Lambda de Yeo-Johnson estimado em amostra; aplicado a todos os registros.
+transform_yeojohnson_lambda_atraso_chegada_min,167132,100000,Lambda de Yeo-Johnson estimado em amostra; aplicado a todos os registros.
+B3_bootstrap_mediana,152094,40925,Até 10000 voos por empresa e 500 reamostragens (custo computacional).
+C2_mannwhitney_faixas,167132,167132,Mann-Whitney pareado com até 300000 observações por faixa (n enorme; efeito é o que importa).
+C3_spearman_hora_atraso,167132,167132,sem amostragem (população completa)
+D2_spearman_matriz,167132,167132,sem amostragem (população completa)

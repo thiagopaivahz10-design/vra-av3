@@ -1,0 +1,23 @@
+{
+  "registros": 177420,
+  "variaveis": 12,
+  "duplicatas_linha_inteira": 1,
+  "duplicatas_chave_voo": 1471,
+  "chave_voo": [
+    "empresa",
+    "numero_voo",
+    "origem",
+    "destino",
+    "partida_prevista"
+  ],
+  "status_bruto": {
+    "REALIZADO": 171897,
+    "CANCELADO": 5523
+  },
+  "cancelados_com_horario_real": 0,
+  "realizados_sem_horario_real": 0,
+  "realizados_sem_horario_previsto": 4573,
+  "realizados_sem_algum_horario": 4573,
+  "chegada_real_antes_partida_real": 0,
+  "chegada_prevista_antes_partida_prevista": 0
+}

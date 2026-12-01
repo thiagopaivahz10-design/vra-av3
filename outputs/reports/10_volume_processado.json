@@ -1,0 +1,10 @@
+{
+  "registros_brutos": 177420,
+  "registros_apos_limpeza": 177419,
+  "duplicatas_removidas": 1,
+  "variaveis_brutas": 12,
+  "variaveis_apos_limpeza": 30,
+  "registros_com_atraso_valido": 167132,
+  "tamanho_parquet_limpo_mb": 3.833,
+  "volume_efetivamente_processado": "100% dos registros brutos (sem amostragem na preparação)"
+}

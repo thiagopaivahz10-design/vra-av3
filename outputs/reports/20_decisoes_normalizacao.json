@@ -1,0 +1,21 @@
+{
+  "assimetria_original": {
+    "atraso_partida_min": 13.646168870192927,
+    "atraso_chegada_min": 12.873123505789165
+  },
+  "curtose_original": {
+    "atraso_partida_min": 285.440786235317,
+    "atraso_chegada_min": 263.25708590045946
+  },
+  "lambda_yeojohnson": {
+    "atraso_partida_min": 0.6751697670023037,
+    "atraso_chegada_min": 0.7298686758711275
+  },
+  "decisao_1_transformar": "SIM, apenas para visualização e para eventuais métodos paramétricos (distribuição muito assimétrica e de cauda pesada). A variável original é mantida em minutos para interpretação gerencial.",
+  "decisao_2_testes": "Testes baseados em postos (Kruskal-Wallis, Mann-Whitney, Spearman) são invariantes a transformações monotônicas; por isso são usados no lugar de ANOVA/Pearson, sem depender da transformação.",
+  "decisao_3_padronizacao": "Z-score/min-max NÃO aplicados: não há modelos baseados em distância (k-means/PCA/regularização). Reescalar não corrige assimetria e só alteraria a unidade dos minutos. Seria necessário se variáveis de escalas muito diferentes (ver tabela 21) entrassem juntas em uma métrica de distância.",
+  "melhor_transformacao_por_variavel": {
+    "atraso_chegada_min": "log com sinal",
+    "atraso_partida_min": "log com sinal"
+  }
+}

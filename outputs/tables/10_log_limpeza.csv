@@ -1,0 +1,11 @@
+﻿etapa,decisao,justificativa,linhas_antes,linhas_depois,registros_afetados
+1. Ausentes,"Strings vazias e tokens ('NÃO INFORMADO', 'N/I', '-', ...) -> NA","Uniformiza ausência; o caso 'voo realizado sem horário real' vira categoria própria (passo 7), não é imputado.",177420,177420,197635
+2. Texto,"Maiúsculas, sem acentos, sem espaços duplicados",Evita que 'Cancelado ' e 'CANCELADO' contem como categorias diferentes.,177420,177420,0
+3. Códigos,Códigos ICAO fora do formato (empresa 3 letras; aeródromo 4 letras) -> NA,Registro mantido (outras colunas são úteis); apenas o código inválido deixa de ser agrupado. ,177420,177420,25
+4. Situação,"Rótulos -> {REALIZADO, CANCELADO, NAO_REALIZADO, NAO_INFORMADO}",Base única de categorias para as análises de cancelamento.,177420,177420,177420
+5. Duplicatas,Remove linhas 100% idênticas (mantém a 1ª),"Mesmo voo/horários/situação repetido não é evento novo. Restam 1470 repetições da chave ['empresa', 'numero_voo', 'origem', 'destino', 'partida_prevista'] com valores diferentes (mantidas, pois podem ser correções/remarcações).",177420,177419,1
+6. Datas,Conversão de texto para datetime (vários formatos),Valores informados mas não convertidos viram NaT e são contados.,177419,177419,0
+1b. Colunas sem informação,"Colunas 100% ausentes (codigo_justificativa) mantidas no Parquet, fora das análises",Sem nenhum valor informado não há o que analisar (ex.: causas/justificativas dos atrasos).,177419,177419,177419
+7a. Voo realizado sem algum horário (real ou previsto),Categoria própria REALIZADO_NAO_INFORMADO (não imputa),Sem os 4 horários não há atraso calculável; imputar distorceria. O volume e a distribuição desses casos viram objeto de análise.,177419,177419,4573
+7b. Incoerências,Cancelado com horário real -> sem atraso; duração <= 0 -> fora da análise de atraso,Atraso de voo cancelado não faz sentido; duração <= 0 indica erro de registro.,177419,177419,0
+7c. Outliers,Atraso > 1440 min ou < -180 min -> fora da análise de atraso,"Limites físicos/operacionais (erro de data). Outliers estatísticos (IQR) NÃO são removidos: a cauda longa é fenômeno real (pane, clima) e o interesse gerencial está nela.",177419,177419,191

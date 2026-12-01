@@ -1,0 +1,44 @@
+﻿arquivo,gerado_por,descricao
+outputs/tables/00_arquivos_importados.csv,ingest.py,Registros/variáveis/tamanho por arquivo importado
+outputs/reports/00_resumo_ingestao.json,ingest.py,"Volume total importado (registros, variáveis, MB)"
+outputs/tables/01_auditoria_vazios_tokens.csv,audit.py,Vazios e tokens 'não informado' por coluna (base bruta)
+outputs/tables/02_auditoria_datas.csv,audit.py,Taxa de conversão de datas/horários
+outputs/tables/03_auditoria_categorias.csv,audit.py,Variantes de grafia e códigos inválidos
+outputs/tables/03b_auditoria_situacao_valores.csv,audit.py,Valores brutos de Situação Voo
+outputs/tables/04_auditoria_outliers_atraso.csv,audit.py,"Estatísticas e contagem de outliers de atraso (base bruta, sem filtros)"
+outputs/reports/01_resumo_auditoria.json,audit.py,Principais números da auditoria de qualidade
+outputs/figures/02_auditoria_qualidade.png,audit.py,"Painel de auditoria: ausentes, cauda de atrasos e status"
+outputs/tables/10b_limpeza_ausentes_convertidos.csv,clean.py,Vazios/tokens convertidos para NA
+outputs/tables/10c_limpeza_padronizacao_categorias.csv,clean.py,Categorias antes/depois da padronização
+outputs/tables/11_impacto_antes_depois_atrasos.csv,clean.py,Estatísticas de atraso antes/depois do tratamento
+outputs/tables/11b_impacto_ausentes.csv,clean.py,% ausente por coluna antes/depois
+outputs/tables/11c_status_analitico.csv,clean.py,Distribuição final do status analítico
+outputs/tables/10_log_limpeza.csv,clean.py,Log de decisões de limpeza com justificativa e impacto
+outputs/reports/10_volume_processado.json,clean.py,Volume processado na limpeza
+outputs/figures/03_normalizacao_transformacoes.png,transform_diag.py,Histogramas antes/depois das transformações e QQ-plot
+outputs/tables/20_diagnostico_transformacoes.csv,transform_diag.py,Assimetria/curtose por transformação
+outputs/tables/21_diagnostico_escala.csv,transform_diag.py,"Média, desvio e amplitude das variáveis numéricas (evidência de escalas diferentes)"
+outputs/reports/20_decisoes_normalizacao.json,transform_diag.py,Decisões e justificativas sobre normalização/transformação
+outputs/tables/A1_status_analitico.csv,analysis.py,Distribuição dos voos por status analítico
+outputs/tables/A2_descritiva_atrasos.csv,analysis.py,Estatísticas descritivas dos atrasos (voos com horário real válido)
+outputs/tables/A3_serie_mensal.csv,analysis.py,"Série mensal: volume, cancelamento, não informado, mediana e P90 do atraso"
+outputs/figures/A_descritiva.png,analysis.py,Distribuição do atraso e séries mensais
+outputs/tables/B1_empresas_kpis.csv,analysis.py,"KPIs por empresa: volume, cancelamento, atraso (média/mediana/P90), evento adverso com IC"
+outputs/tables/B2_ranking_por_metrica.csv,analysis.py,Posição de cada empresa por métrica (1 = melhor)
+outputs/tables/B2b_correlacao_rankings.csv,analysis.py,Spearman entre rankings de empresas por métrica
+outputs/figures/B_empresas.png,analysis.py,Evento adverso por empresa (IC) e estabilidade dos rankings
+outputs/tables/B3_bootstrap_mediana_atraso.csv,analysis.py,IC 95% bootstrap da mediana do atraso de chegada
+outputs/tables/C1_atraso_por_hora.csv,analysis.py,Mediana/P90 do atraso e cancelamento por hora prevista de partida
+outputs/figures/C_atraso_por_hora.png,analysis.py,Atraso e cancelamento por hora do dia
+outputs/tables/C2_comparacoes_pareadas_faixas.csv,analysis.py,Mann-Whitney entre faixas (Bonferroni) com tamanho de efeito
+outputs/tables/D1_associacao_cancelamento.csv,analysis.py,Qui-quadrado e V de Cramér: cancelamento x variáveis
+outputs/tables/D2_correlacao_spearman.csv,analysis.py,Matriz de Spearman entre variáveis numéricas
+outputs/tables/D3_recuperacao_por_duracao.csv,analysis.py,Voos que saíram atrasados: tempo recuperado por faixa de duração
+outputs/figures/D_associacoes.png,analysis.py,Correlações e recuperação de atraso por duração do voo
+outputs/tables/E1_rotas_piores_limite_inferior_IC.csv,analysis.py,"Rotas com pior taxa de evento adverso (ordenadas pelo limite inferior do IC de Wilson, conservador)"
+outputs/tables/E2_aeroportos_origem.csv,analysis.py,"Aeroportos de origem: volume, taxa de evento adverso e IC"
+outputs/figures/E_concentracao.png,analysis.py,Concentração de voos/eventos adversos por rota e volume x taxa por aeroporto
+outputs/tables/F1_associacao_nao_informado.csv,analysis.py,O 'realizado sem horário real' é aleatório? Qui-quadrado e V de Cramér
+outputs/tables/F2_sensibilidade_cenarios.csv,analysis.py,Taxa de evento adverso por empresa sob 3 tratamentos do 'não informado' e variação do ranking
+outputs/figures/F_sensibilidade_nao_informado.png,analysis.py,Faixa de variação do evento adverso por empresa conforme o tratamento do 'não informado'
+outputs/reports/30_resultados_chave.json,analysis.py,Números-chave para o relatório e o vídeo

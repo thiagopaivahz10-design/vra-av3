@@ -1,0 +1,13 @@
+{
+  "arquivos_lidos": 2,
+  "registros_brutos": 177420,
+  "variaveis_originais_max": 12,
+  "variaveis_pos_ingestao": 14,
+  "tamanho_total_arquivos_brutos_mb": 23.923,
+  "tamanho_parquet_mb": 2.88,
+  "razao_bruto_sobre_parquet": 8.31,
+  "periodos": [
+    ""
+  ],
+  "segundos": 1.7
+}
