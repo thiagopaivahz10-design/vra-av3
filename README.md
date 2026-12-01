@@ -5,11 +5,12 @@
 
 | Nome completo | Matrícula |
 |---|---|
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
-| _preencher_ | _preencher_ |
+| FABIO BRASILEIRO| 2240105747|
+| PEDRO HENRIQUE | 2240100748 |
+| THIAGO PAIVA | 2240200523 |
+| KAIQUE GOMES | 2240106267 |
+| MATHEUS ESPINOLA | _preencher_ |
+| MARCIO | _preencher_ |
 
 ## 1. Objetivo
 
